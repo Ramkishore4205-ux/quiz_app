@@ -12,8 +12,7 @@ A REST API built with **Python**, **FastAPI**, and **Pydantic** (persisted with 
 ## Run Locally
 
 ```powershell
-cd e:\python__1\quiz_api
-& "C:\Users\Harihara Sudhan N\AppData\Local\Programs\Python\Python313\python.exe" -m uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload
+
 ```
 
 Interactive OpenAPI docs are available at `http://127.0.0.1:8000/docs`.
