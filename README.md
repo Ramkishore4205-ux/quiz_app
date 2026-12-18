@@ -20,6 +20,4 @@ Interactive OpenAPI docs are available at `http://127.0.0.1:8000/docs`.
 ## Run Tests
 
 ```powershell
-cd e:\python__1\quiz_api
-& "C:\Users\Harihara Sudhan N\AppData\Local\Programs\Python\Python313\python.exe" -m unittest discover -s tests -v
-```
+
